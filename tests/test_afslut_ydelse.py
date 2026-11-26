@@ -13,25 +13,25 @@ from q_cura.functionality.launch import (
 
 # Udfyld testdata meget omhyggeligt før kørsel.
 CITIZEN_ID = (
-    "0a8a6458-695b-4c43-ba4f-6b8705600c74"
+    "fc93ea86-e149-466b-ab4c-364972fc339e"
 )
 
 YDELSE_NAVN = (
-    "Kropsbårne hjælpemidler § 112 (Paryk)"
+    "Kropsbårne hjælpemidler § 112 (Indlæg fodtøj)"
 )
 
 # Brug det korte leverandørnavn, som står
 # i Hjælpemidler-oversigten.
-LEVERANDOER = "(Hjælpemidler) Sahva A/S"
+LEVERANDOER = "(Hjælpemidler) Ortopædisk Håndskomageri Lars Nielsen ApS"
 
 # Dansk dato i rækkefølgen dag, måned, år.
 # Punktum er ikke nødvendigt.
-SLUTDATO = "30-9-2026"
+SLUTDATO = "25-11-2026"
 
 # Skal være en eksisterende valgmulighed
 # i Cura-feltet "Afslutningsårsag".
 AFSLUTNINGSAARSAG = "Klarer sig selv"
-BEMAERKNINGER = "4999,83 sko"
+BEMAERKNINGER = "3336.92"
 
 
 async def main() -> None:

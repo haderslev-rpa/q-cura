@@ -485,7 +485,7 @@ async def aaben_og_valider_ydelse(
         ikke svarer til de forventede værdier.
     """
     clickable_area = ydelse_row.locator(
-        "div.mat-ripple.clickable"
+        ":scope > div.clickable[matripple]" # gamle div.mat-ripple.clickable
     ).first
 
     await clickable_area.click()
